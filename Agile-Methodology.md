@@ -7,3 +7,4 @@
 5. Crystal
 6. Feature-Driven Development (FDD)
 7. Dynamic Systems Development Method (DSDM)
+8. Adaptive Project Framework (APF)
