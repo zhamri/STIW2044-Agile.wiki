@@ -204,12 +204,12 @@ http://localhost:8080/swagger-ui/index.html
 - Task T4: Swagger review against observed behavior.
 
 ### 3. Automation (CI/CD & Tests)
-Task A1: Unit tests (service & param validation) with JUnit 5.
-Task A2: Web layer tests (MockMvc) for 200/400/401/403.
-Task A3: Integration tests using Testcontainers MySQL for pagination & filters realism.
-Task A4: Contract tests: Postman collection or Spring Cloud Contract (publish openapi.json, validate in CI).
-Task A5: GitHub Actions: build, run tests, Jacoco coverage ≥ 80%.
-Task A6: Docker build & push to Docker Hub on main and tags; run container-based smoke (curl GET /api/users) in CI before publish.
+- Task A1: Unit tests (service & param validation) with JUnit 5.
+- Task A2: Web layer tests (MockMvc) for 200/400/401/403.
+- Task A3: Integration tests using Testcontainers MySQL for pagination & filters realism.
+- Task A4: Contract tests: Postman collection or Spring Cloud Contract (publish openapi.json, validate in CI).
+- Task A5: GitHub Actions: build, run tests, Jacoco coverage ≥ 80%.
+- Task A6: Docker build & push to Docker Hub on main and tags; run container-based smoke (curl GET /api/users) in CI before publish.
 
 ### 4. Quality Assurance (Gates & Evidence)
 - Task Q1: Update RTM mapping (Story → AC → Tests).
