@@ -310,6 +310,23 @@ curl -u viewer:password "http://localhost:8080/api/users?page=2&size=10&sort=cre
 curl -u viewer:password "http://localhost:8080/api/users?includeInactive=true"
 ```
 
+## Try this (Other Endpoints)
+```
+POST /api/users (create)
+
+GET /api/users (list + pagination + filters) ## refer the above example
+
+GET /api/users/{id} (get one)
+
+PUT /api/users/{id} (full update)
+
+PATCH /api/users/{id} (partial update)
+
+DELETE /api/users/{id} (soft delete optional)
+
+POST /api/users/{id}/verify (mark email verified)
+```
+
 ## References:
 1. https://en.wikipedia.org/wiki/User_story
 1. https://www.atlassian.com/agile/project-management/user-stories
